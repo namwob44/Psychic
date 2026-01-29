@@ -1,21 +1,34 @@
-Welcome to Psychic! [ICRA 2026 submission!]
+# Welcome to Psychic! [ICRA 2026 submission!]
 
 This is a teleoperation intent inferencing ROS Package.
-We focus on using structured ML to approximate and predict how operator's want to move on the fly.
-The benefit of our strategy is the light weight framework that allows for a probablisitic approach in approximating where and how an operator is navigating toward an inferred goal.
+We focus on using structured ML to approximate and predict how operators' want to move in real-time.
+The benefit of our strategy is the light weight framework that allows for a probablisitic approach in approximating where and how an operator is navigating toward an inferred goal. This is the first of a larger suite of open-source intent inference tools for teleoperation, shared control, and model-based control (RL and MPC frameworks) which will be rolling out in collaboration with 
 
+If you use our package or find it helpful, please cite us below! The more people that know of this work the more we can continue to prioritize support for the community with these open-source package/tools!
 
+[Bowman, M., & Zhang, X. (2025). Human Motion Intent Inferencing in Teleoperation Through a SINDy Paradigm. arXiv preprint arXiv:2511.08377.](https://arxiv.org/abs/2511.08377)
 
-dependencies needed:
-we rely on four packages
-pysindy, scipy, sklearn, math, numpy,
+Also we would strongly encourage supporting the community over at [pySINDy](https://pysindy.readthedocs.io/en/latest/#) for their amazing opensource tools. 
 
+## Stay tuned and coming soon:
 
-
-Stay tuned and coming soon:
-
-1) ROS package deployment
+1) ROS package deployment and improvements to action_lib.
 2) Examples for use in Model-Based Control
 3) Extensions for rotational information
-4) Custom candidate and domain knowledge
+4) Custom candidate and domain knowledge for SINDy library
 5) Exploring "Jumpy" vs "Diffusive" operator behavior.
+6) Extensions to inter-dependent dimensions in motion.
+
+## dependencies and installation needed:
+we rely on the following packages:
+pysindy, scipy, sklearn, math, numpy,
+
+1) Please install dependencies with: pip install package_name
+2) Afterwards use the following command in your catkin_ws/src/ folder: git clone https://github.com/namwob44/Psychic
+3) then perform: catkin_make -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+
+## running the nodes and topics we expect and use:
+rosrun psychic_node psychic_infer_node
+
+
+
