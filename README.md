@@ -12,7 +12,7 @@ Also we would strongly encourage supporting the community over at [pySINDy](http
 
 ## Stay tuned and coming soon:
 
-1) ROS package deployment and improvements to action_lib.
+1) ROS package improvements and new approaches for outputing model-based approximations.
 2) Examples for use in Model-Based Control
 3) Extensions for rotational information
 4) Custom candidate and domain knowledge for SINDy library
@@ -21,14 +21,18 @@ Also we would strongly encourage supporting the community over at [pySINDy](http
 
 ## dependencies and installation needed:
 we rely on the following packages:
-pysindy, scipy, sklearn, math, numpy,
+pysindy, sklearn, math, numpy,
 
 1) Please install dependencies with: pip install package_name
-2) Afterwards use the following command in your catkin_ws/src/ folder: git clone https://github.com/namwob44/Psychic
-3) then perform: catkin_make -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+2) for pysindy we use: pip install git+https://github.com/dynamicslab/pysindy.git@a064736
+3) this version requires we use scikit: pip install scikit-learn==1.7.0
+4) Afterwards use the following command in your catkin_ws/src/ folder: git clone https://github.com/namwob44/Psychic
+5) then perform: catkin_make -DCMAKE_POLICY_VERSION_MINIMUM=3.5
 
 ## running the nodes and topics we expect and use:
-rosrun psychic_node psychic_infer_node
+use the following line to run our example node, custom with a single csv trial from a experiment.
+
+roslaunch psychic_ros psychic_example.launch
 
 
 
