@@ -1,0 +1,31 @@
+<launch>
+
+
+
+<!-- This node is an example node for running publishing data points from a csv -->
+<node name= "psychic_data_repeater_node" pkg="psychic_ros" type="data_repeater_node.py" output="screen" />
+
+
+<!-- This is the main inference node to include in your own launch -->
+
+<node name= "psychic_infer_node" pkg="psychic_ros" type = "ros_node_mockup.py" output="screen">
+<param name = "frame_id" value = "map"/>
+<param name = "grid_resolution" value ="0.02"/>
+<param name = "prediction_horizon" value ="2"/>
+<param name = "reachability_horizon" value ="4"/>
+<rosparam param="bounds">
+x: [-0.1, 0.7]
+y: [-0.7, 0.1]
+z: [-0.1, 0.7]
+</rosparam>
+
+</node>
+<rosparam param="psychic_infer_node/bounds">
+x: [-0.1, 0.7]
+y: [-0.7, 0.1]
+z: [-0.1, 0.7]
+</rosparam>
+
+</launch>
+
+
