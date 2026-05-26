@@ -24,15 +24,27 @@ we rely on the following packages (config and yaml files for conda environments 
 pysindy, sklearn, math, numpy,
 
 1) Please install dependencies with: pip install package_name
-2) for pysindy we use: pip install git+https://github.com/dynamicslab/pysindy.git@a064736
-3) this version requires we use scikit: pip install scikit-learn==1.7.0
-4) Afterwards use the following command in your catkin_ws/src/ folder: git clone https://github.com/namwob44/Psychic
-5) then perform: catkin_make -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+2) for pysindy we use:
+```bash
+pip install git+https://github.com/dynamicslab/pysindy.git@a064736
+```
+4) this version requires we use scikit:
+```bash
+ pip install scikit-learn==1.7.0
+```
+5) Afterwards use the following command in your catkin_ws/src/ folder:
+```bash
+git clone https://github.com/namwob44/Psychic
+```
+6) then perform:
+``` bash
+catkin_make -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+```
 
 ## running the nodes and topics we expect and use:
 use the following line to run our example node, custom with a single csv trial from an experiment.
-
+```bash
 roslaunch psychic_ros psychic_example.launch
-
+```
 
 
