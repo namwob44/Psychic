@@ -6,7 +6,8 @@ The benefit of our strategy is the light weight framework that allows for a prob
 
 If you use our package or find it helpful, please cite us below! The more people that know of this work the more we can continue to prioritize support for the community with these open-source package/tools! 
 
-[Bowman, M., & Zhang, X. (2025). Human Motion Intent Inferencing in Teleoperation Through a SINDy Paradigm. In 2026 IEEE International Conference on Robotics and Automation (ICRA) (pp. 1902-1909). IEEE.] (https://ieeexplore.ieee.org/abstract/document/11696246) [or access to the preprint is arXiv preprint arXiv:2511.08377.](https://arxiv.org/abs/2511.08377)
+[Bowman, M., & Zhang, X. (2025). Human Motion Intent Inferencing in Teleoperation Through a SINDy Paradigm. In 2026 IEEE International Conference on Robotics and Automation (ICRA) (pp. 1902-1909). IEEE.](https://ieeexplore.ieee.org/abstract/document/11696246) 
+or access to the [preprint is arXiv preprint arXiv:2511.08377.](https://arxiv.org/abs/2511.08377)
 
 Also we would strongly encourage supporting the community over at [pySINDy](https://pysindy.readthedocs.io/en/latest/#) for their amazing opensource tools. 
 
